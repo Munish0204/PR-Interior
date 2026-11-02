@@ -15,7 +15,7 @@ const contactInfo = [
       </svg>
     ),
     label: "Visit Us",
-    value: "Edayarpalayam, Coimbatore",
+    value: "Edayarpalayam,  Coimbatore",
     sub: "Tamil Nadu, India — 641025",
   },
   {
